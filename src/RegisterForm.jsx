@@ -416,7 +416,7 @@ function RegisterForm() {
 
                 <>
 
-                    <h2>Register</h2>
+                    <h2> Employee Details Register</h2>
 
                     <form onSubmit={handleRegister}>
 
