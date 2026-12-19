@@ -555,7 +555,7 @@ function RegisterForm() {
 
                     <hr />
 
-                    <h3>Employee Management</h3>
+                    <h3>Employee Details Management</h3>
 
 
                     {/* EMPLOYEE FORM */}
