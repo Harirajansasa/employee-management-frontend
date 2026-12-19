@@ -549,7 +549,7 @@ function RegisterForm() {
 
                 <>
 
-                    <h2>Welcome, {user.name}!</h2>
+                    <h2>Welcome, {user.name}! to the Employee Dashboard</h2>
 
                     <p>Email: {user.email}</p>
 
